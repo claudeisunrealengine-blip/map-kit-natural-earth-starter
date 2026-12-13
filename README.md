@@ -2,6 +2,8 @@
 
 A free starter pack of map files (SVG and GeoJSON) built from Natural Earth open map data.
 
+Full pack on Ko-fi (Map Kit World and Europe Maps): https://ko-fi.com/s/2889a690a0
+
 ## Contents
 
 - SVG map files and GeoJSON data, packed in `map-kit-natural-earth-starter.zip` (see the listing record for the file list).
