@@ -1,12 +1,12 @@
 # Map Kit: Natural Earth Starter Pack
 
-A free starter pack of map files (SVG and GeoJSON) built from Natural Earth open map data.
+A free starter with one political world map (SVG) built from Natural Earth open map data.
 
 Full pack on Ko-fi (Map Kit World and Europe Maps): https://ko-fi.com/s/2889a690a0
 
 ## Contents
 
-- World and Europe maps and two globe views (SVG), four GeoJSON layers, a read-me and credits, packed in `map-kit-natural-earth-starter.zip`.
+- One world political map (SVG), a read-me and credits, packed in `map-kit-natural-earth-starter.zip`.
 
 ## Borders
 
