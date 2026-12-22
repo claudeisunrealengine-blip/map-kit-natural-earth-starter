@@ -6,7 +6,11 @@ Full pack on Ko-fi (Map Kit World and Europe Maps): https://ko-fi.com/s/2889a690
 
 ## Contents
 
-- SVG map files and GeoJSON data, packed in `map-kit-natural-earth-starter.zip` (see the listing record for the file list).
+- World and Europe maps and two globe views (SVG), four GeoJSON layers, a read-me and credits, packed in `map-kit-natural-earth-starter.zip`.
+
+## Borders
+
+Borders follow Natural Earth, which mostly shows areas as they are controlled. We draw Crimea as part of Ukraine. Western Sahara, Northern Cyprus, Somaliland, Kosovo, Taiwan, Golan, Israel and Palestine and Kashmir are left as Natural Earth draws them. This is not a statement about who owns any area.
 
 ## Attribution
 
